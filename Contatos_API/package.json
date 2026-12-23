@@ -1,0 +1,20 @@
+{
+  "name": "contatos-api",
+  "version": "1.0.0",
+  "description": "API de contatos desenvolvida com Node.js e Express, utilizando lista em memória.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "api",
+    "contatos",
+    "express",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
